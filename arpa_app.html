@@ -496,6 +496,35 @@
     box-sizing: border-box;
   }
 </style>
+<style id="tema-laboratorio">
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+/* TEMA «LABORATORIO» per il Magazzino (proposta 04/12/2026): stessi colori e caratteri del Programma di Servizio.
+   Solo aspetto: per tornare indietro si toglie il blocco. */
+:root{
+  --blu:#0f3d3a; --blu2:#0f5c55; --acc:#0f5c55; --acc2:#3f8f86; --primary:#0f5c55; --primary-soft:#e6f0ee;
+  --bg:#f6f3ec; --card:#fffdf8; --txt:#1c1917; --txt2:#57534e; --txt3:#8a8178; --bord:#e4ddcf;
+  --shadow:none; --rad:10px; --radSm:6px;
+}
+body{ font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif; }
+#pin-overlay, #pin-loader{ background:#f6f3ec !important; font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif !important; }
+.pin-box{ background:#fffdf8 !important; border-radius:8px !important; border:1px solid #e4ddcf; box-shadow:none !important; }
+.pin-loader-spinner{ border-color:rgba(15,92,85,.2) !important; border-top-color:#0f5c55 !important; }
+.pin-logo{ color:#6b5d45 !important; font-size:12px !important; font-weight:700 !important; letter-spacing:.12em !important; text-transform:uppercase; }
+.pin-subtitle{ color:#1c1917 !important; font-size:22px !important; font-weight:700 !important; margin-top:4px; }
+.pin-title{ color:#57534e !important; }
+.pin-dot{ border-color:#b9ab8c !important; }
+.pin-dot.filled{ background:#0f5c55 !important; border-color:#0f5c55 !important; }
+.pin-key{ background:#f1ece1 !important; color:#1c1917 !important; border-radius:8px !important; font-family:'IBM Plex Mono',ui-monospace,monospace !important; font-weight:600 !important; border:1px solid #e4ddcf !important; }
+.pin-key:active{ background:#e6f0ee !important; }
+.pin-key.pin-key-del{ background:#fbe4e1 !important; color:#b3261e !important; border-color:#f3c9c3 !important; }
+.pin-key.pin-key-empty{ background:transparent !important; border-color:transparent !important; }
+/* Barra delle sedi: la sede attiva resta ben riconoscibile (chiara su verde) */
+.sede-btn.active{ background:#fffdf8 !important; color:#0f3d3a !important; }
+.sede-btn:not(.active){ color:rgba(255,255,255,.78) !important; }
+.header-badge{ background:rgba(255,255,255,.08) !important; border-color:rgba(255,255,255,.28) !important; color:#d5e6e2 !important; }
+.sede-btn, .modal-btn, button{ transition:background-color .15s ease-out, color .15s ease-out, border-color .15s ease-out; }
+@media (prefers-reduced-motion: reduce){ *, *::before, *::after{ transition:none !important; animation:none !important; } }
+</style>
 </head>
 <body>
 
